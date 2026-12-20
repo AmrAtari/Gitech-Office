@@ -1,0 +1,10 @@
+node_modules
+.env
+.env.local
+.agent-public-url
+.whatsapp-session
+.agent-serve
+memory
+.demo-state/
+.demo-accounts.json
+.agent-demo-url

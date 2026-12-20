@@ -1,0 +1,13 @@
+_backup*/
+*.zip
+node_modules/
+.env
+.env.*
+.whatsapp-session/
+.demo-state/
+.demo-accounts.json
+.agent-serve/
+.agent-public-url
+.agent-demo-url
+.wtest
+memory/

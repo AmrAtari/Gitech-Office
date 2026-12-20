@@ -1,0 +1,37 @@
+{
+  "name": "gitech-office",
+  "private": true,
+  "type": "module",
+  "description": "agent project: gitech-office",
+  "scripts": {
+    "dev": "agent-sdk dev",
+    "start": "agent-sdk dev",
+    "office": "node scripts/start-office.mjs",
+    "validate": "agent-sdk validate --dir .",
+    "info": "agent-sdk info --dir .",
+    "run:demo": "agent-sdk run --dir . --message \"Hello GITECH Office. Explain which maintenance tasks you can handle.\"",
+    "eval": "agent-sdk eval --dir .",
+    "check": "tsc --noEmit",
+    "test": "node --test tests/workflow.test.ts tests/contracts.test.ts tests/short-urls.test.ts tests/projects.test.ts tests/contract-document.test.ts tests/tasks.test.ts tests/demo.test.ts tests/tasks-app.test.ts"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.7.8",
+    "@napi-rs/canvas": "^1.2.1",
+    "@pdf-lib/fontkit": "^1.1.1",
+    "@whiskeysockets/baileys": "^7.2.0",
+    "arabic-reshaper": "^1.1.0",
+    "imapflow": "^2.15.0",
+    "mailparser": "^3.15.5",
+    "nodemailer": "^10.6.7",
+    "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.4",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/mailparser": "^3.9.0",
+    "@types/node": "^22.14.0",
+    "@types/nodemailer": "^8.0.2",
+    "@types/qrcode": "^1.5.6",
+    "typescript": "6.0.3"
+  }
+}
